@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore — Каталог компьютерной техники</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <a href="#" class="logo">Tech<span>Store</span></a>
+            <nav>
+                <a href="#catalog">Каталог</a>
+                <a href="#selected">Выбранные товары</a>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <section class="hero">
+            <div class="hero-content">
+                <p class="hero-label">Магазин компьютерной техники</p>
+                <h1>Технологии для твоих возможностей</h1>
+                <p>Выбирай качественную технику для работы, учёбы и развлечений.</p>
+                <a href="#catalog" class="hero-button">Перейти в каталог</a>
+            </div>
+        </section>
+        <section id="catalog" class="catalog-section">
+            <div class="section-heading">
+                <div>
+                    <p class="section-label">Наш ассортимент</p>
+                    <h2>Каталог товаров</h2>
+                </div>
+                <p class="section-description">Подбери технику под свои задачи</p>
+            </div>
+            <div class="filters">
+                <div class="filter-item">
+                    <label for="categoryFilter">Категория</label>
+                    <select id="categoryFilter">
+                        <option value="all">Все категории</option>
+                        <option value="Ноутбуки">Ноутбуки</option>
+                        <option value="Видеокарты">Видеокарты</option>
+                        <option value="Процессоры">Процессоры</option>
+                        <option value="Мониторы">Мониторы</option>
+                    </select>
+                </div>
+                <div class="filter-item">
+                    <label for="sortSelect">Сортировка по цене</label>
+                    <select id="sortSelect">
+                        <option value="default">По умолчанию</option>
+                        <option value="asc">Сначала дешевле</option>
+                        <option value="desc">Сначала дороже</option>
+                    </select>
+                </div>
+            </div>
+            <div id="productList" class="product-list"></div>
+        </section>
+        <section id="selected" class="selected-section">
+            <div class="section-heading">
+                <div>
+                    <p class="section-label">Твой выбор</p>
+                    <h2>Выбранные товары</h2>
+                </div>
+            </div>
+            <div id="selectedList" class="selected-list"></div>
+        </section>
+    </main>
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <button id="closeModal" class="close-btn" aria-label="Закрыть окно">×</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 TechStore. Каталог компьютерной техники.</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
